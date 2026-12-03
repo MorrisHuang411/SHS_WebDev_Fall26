@@ -37,10 +37,112 @@
             font-size: 12px;
             text-align: center;
         }
+        .class{
+  property: value;
+}.title{
+  color: red;
+  font-family: 'Trebuchet MS', sans-serif; 
+}
+
+.title-large {
+  font-size: 2rem;
+}
+
+.title-small {
+  font-size: .5rem;
+}
+button:hover{
+color: blue;
+}
+#morecontent {
+  background-color: yellow;
+}
+.myButton {
+	box-shadow: 3px 4px 0px 0px #899599;
+	background:linear-gradient(to bottom, #ededed 5%, #bab1ba 100%);
+	background-color:#ededed;
+	border-radius:15px;
+	border:1px solid #d6bcd6;
+	display:inline-block;
+	cursor:pointer;
+	color:#3a8a9e;
+	font-family:Arial;
+	font-size:17px;
+	padding:7px 36px;
+	text-decoration:none;
+	text-shadow:0px 0px 0px #e1e2ed;
+}
+.myButton:hover {
+	background:linear-gradient(to bottom, #bab1ba 5%, #ededed 100%);
+	background-color:#bab1ba;
+}
+.myButton:active {
+	position:relative;
+	top:1px;
+}
+
+
+.myButton1  {
+	box-shadow: 3px 4px 0px 0px #1564ad;
+	background:linear-gradient(to bottom, #79bbff 5%, #378de5 100%);
+	background-color:#79bbff;
+	border-radius:5px;
+	border:1px solid #337bc4;
+	display:inline-block;
+	cursor:pointer;
+	color:#ffffff;
+	font-family:Arial;
+	font-size:17px;
+	font-weight:bold;
+	padding:12px 44px;
+	text-decoration:none;
+	text-shadow:0px 1px 0px #528ecc;
+}
+.myButton1:hover {
+	background:linear-gradient(to bottom, #378de5 5%, #79bbff 100%);
+	background-color:#378de5;
+}
+.myButton1:active {
+	position:relative;
+	top:1px;
+}
+
+
+.myButton2 {
+	box-shadow: 0px 1px 0px 0px #fff6af;
+	background:linear-gradient(to bottom, #ffec64 5%, #ffab23 100%);
+	background-color:#ffec64;
+	border-radius:6px;
+	border:1px solid #ffaa22;
+	display:inline-block;
+	cursor:pointer;
+	color:#333333;
+	font-family:Arial;
+	font-size:15px;
+	font-weight:bold;
+	padding:6px 24px;
+	text-decoration:none;
+	text-shadow:0px 1px 0px #ffee66;
+}
+.myButton2:hover {
+	background:linear-gradient(to bottom, #ffab23 5%, #ffec64 100%);
+	background-color:#ffab23;
+}
+.myButton2:active {
+	position:relative;
+	top:1px;
+}
+    
+
+
+
     </style>
 </head>
 
 <body>
+    <table id="hireButtons">
+
+<table id="footerTable">
     <!---------------------------------- Begin the nav-bar ------------->
     <nav class="navbar navbar-expand-md navbar-dark bg-dark">
         <div class="container-fluid">
@@ -76,9 +178,10 @@
         </div>
     </nav>
     <!---------------------------------- End the nav-bar ------------------------------------->
-
+    
     <main class="container-fluid mt-3">
-
+     <span class="title title-large">Example of a Heading Title</span>
+<span class="title title-small">Example of a Footer Title</span>
         <h1 class="text-left my-3 title" tabindex="0">Check out my work!</h1>
         <!-- Edit this line for the title of your page -->
 
@@ -104,13 +207,19 @@
                     <button class="button button2 red">Hire me</button>
                 </td>
                 <td>
-                    <!-- New button 1 here-->
+                    <td>
+                    <button class="myButton">click here</button>
+                    </td>
                 </td>
                 <td>
-                    <!-- New button 2 here-->
+                    <td>
+                    <button class="myButton1">click here</button>
+                    </td>
                 </td>
                 <td>
-                    <!-- New button 3 here-->
+                   <td>
+                   <buttonn class="myButton2">click here</button>
+                   </td>
                 </td>
             </tr>
         </table>
@@ -134,7 +243,7 @@
             <p id="morecontent">
                 Even more content
             </p>
-
+           
             <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Make sure all your content is above this line ↑↑↑↑↑↑↑↑↑-->
     </main>
 
@@ -160,6 +269,9 @@
                 </li>
             </ul>
         </div>
+        <table id="hireButtons">
+
+<table id="footerTable">
     </footer>
     <!---------------------------------- End the footer ------------->
 </body>
