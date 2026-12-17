@@ -2,11 +2,25 @@
 <html>
 <head>
     <title>my nav</title>
-    <style>
-       
-    
-    </style>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
+    <style>
+       .item {
+            color: black;
+        }
+
+        .item:hover {
+            background-color: #ff9e02;
+            color: white;
+        }  
+     .navbar-nav .nav-link:hover {
+            background-color: rgb(0, 255, 242) !important; 
+            color: black !important;  
+            border-radius: 5px;
+        }
+
+    </style>
+    
+
 </head>
 <body>
    <!--Main Navigation-->
@@ -80,14 +94,14 @@
               class="dropdown-menu dropdown-menu-end"
               aria-labelledby="navbarDropdownMenuLink"
             >
-              <li>
-                <a class="dropdown-item" href="#">Some news</a>
+              <li >
+                <a class="dropdown-item item" href="#">Some news</a>
               </li>
               <li>
-                <a class="dropdown-item" href="#">Another news</a>
+                <a class="dropdown-item item" href="#">Another news</a>
               </li>
               <li>
-                <a class="dropdown-item" href="#">Something else here</a>
+                <a class="dropdown-item item" href="#">Something else here</a>
               </li>
             </ul>
           </div>

@@ -1,39 +1,138 @@
-
+@import url(https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap);
 .button {
-            background-color: #4c8baf;
-            border: none;
-            color: rgb(0, 255, 229);
-            padding: 2px 6px;
-            text-align: center;
-            text-decoration: none;
-            display: inline-block;
-            font-size: 16px;
-            margin: 4px 2px;
-            cursor: pointer;
-            border-radius: 3px;
-        }
+    background-color: #4c8baf;
+    border: none;
+    color: rgb(0, 255, 229);
+    padding: 2px 6px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
 .button:hover {
-            background-color: #8c543e;
-            color: rgb(0, 242, 255);
-        }
+    background-color: #8c543e;
+    color: rgb(0, 242, 255);
+}
+
 .box {
-            border: 2px solid black;
-            padding: 10px;
-            margin: 10px;
-        }
+    border: 2px solid black;
+    padding: 10px;
+    margin: 10px;
+}
+
 .navbar {
-            background-color: #0015ff;
-            padding-top: 50px;
-            padding-bottom: 50px;
-        }
+    background-color: #0015ff;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
 .type {
-            font-size: 30px;               
-            font-weight: 500;
-            padding: 12px 15px;
-            margin-bottom: 10px;               
-            background-color: rgb(255, 128, 0);          
-            border-radius: 8px;
-            border-left: 5px solid #01ffdd;     
-            transition: transform 0.2s ease, background-color 0.2s ease;
-        }
-        
+    font-size: 30px;
+    font-weight: 500;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    background-color: rgb(255, 128, 0);
+    border-radius: 8px;
+    border-left: 5px solid #01ffdd;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.list-group-item img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.blue {
+    color: #00bbff;
+}
+
+.lead {
+    font-size: 16px;
+    color: #333;
+}
+       #gallery {
+    font-family: "Orbitron", sans-serif;
+    line-height: 1.5em;
+    text-align: center;
+}
+
+#gallery .flip-container {
+    display: inline-block;
+    margin: 20px;
+    perspective: 1000px;
+    width: 500px;
+    height: 400px;
+    padding: 0;
+}
+
+#gallery .flipper {
+    position: relative;    
+    transition: 0.6s;
+    transform-style: preserve-3d;
+}
+
+#gallery .front, 
+#gallery .back {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 500px;
+    height: 400px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    backface-visibility: hidden;
+    overflow: hidden;
+}
+
+#gallery .front {
+    z-index: 2;
+}
+
+#gallery .back {
+    transform: rotateY(180deg);
+    padding-top: 15px;
+}
+
+#gallery .front img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+}
+
+#gallery .flip-container:hover .flipper {
+    transform: rotateY(180deg);
+}
+
+#gallery a {
+    color: black;
+    text-decoration: none;
+}
+
+#gallery .caption, 
+#gallery .back h2 {
+    font-family: "Orbitron", sans-serif;
+    font-size: 1.4em;
+    padding: 10px 10px 0 10px;
+    margin: 0;
+    text-align: center;
+}
+
+#gallery p.caption {
+    position: absolute;
+    bottom: 15px;
+    width: 100%;
+}
+
+#gallery .description {
+    font-size: 0.85em;
+    padding: 10px 15px;
+    text-align: left;
+    font-family: Arial, sans-serif; /* 背面說明文用一般字體更好閱讀 */
+}
