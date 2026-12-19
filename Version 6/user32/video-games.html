@@ -41,14 +41,20 @@
                             <a href="index.html" class="nav-link ">Home</a>
                         </li>
                         <li class="nav-item">
-                            <a href="hobbies.html" class="nav-link active">My hobbies</a>
+                            <a href="hobbies.html" class="nav-link">My hobbies</a>
                         </li>
                         <li class="nav-item">
-                            <a href="aboutMe.html" class="nav-link">About Me</a>
+                            <a href="aboutme.html" class="nav-link">About Me</a>
                         </li>
                         <li class="nav-item">
                             <a href="music.html" class="nav-link"><i class="fas fa-music me-2"></i>My favorite Top 5
                                 music</a>
+                        </li>
+                         <li class="nav-item">
+                            <a href="video-games.html" class="nav-link active"><i class="fas fa-gamepad me-2"></i>My favorite video games</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="奶蛙.html" class="nav-link "><i class="fas fa-eye me-2"></i>點看看👀</a>
                         </li>
                     </ul>
                 </div>
@@ -56,27 +62,38 @@
         </nav>
     </header>
     <div class="my-4">
-        <a href="hobbies.html" class="button">
-            <i class="fas fa-arrow-left me-2"></i>Back to My Hobbies
-        </a>
+        
     </div>
     <main class="container my-auto text-center py-5">
         <h1>My Favorite Video Games</h1>
         <p class="lead">My favorite video games are Arena Breakout, Sleeping Dogs, and Battle cats.</p>
-        <ul class="list-group">
-            <li class="list-group-item"><img src="sleepingdogs.jpeg" alt="Sleeping Dogs" class="img-fluid mb-2">
-                <p>Sleeping Dogs</p>
-            </li>
-            <li class="list-group-item"><img src="battlecats.jpeg" alt="Battle Cats" class="img-fluid mb-2">
-                <p>Battle Cats</p>
-            </li>
-            <li class="list-group-item"><img src="arenabreakout.jpeg" alt="Arena Breakout" class="img-fluid mb-2">
-                <p>Arena Breakout</p>
-            </li>
-        </ul>
+        <div class="table-responsive">
+            <table class="table table-bordered align-middle">
+                <thead class="bg-blue text-black">
+                    <tr>
+                        <th><a href="https://en.wikipedia.org/wiki/Sleeping_Dogs_(video_game)" class="game-button" target="_blank">Sleeping Dogs</a></th>
+                        <th><a href="https://en.wikipedia.org/wiki/Battle_Cats" class="game-button" target="_blank">Battle Cats</a></th>
+                        <th><a href="https://en.wikipedia.org/wiki/Arena_Breakout" class="game-button" target="_blank">Arena Breakout</a></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><img src="sleepingdogs.jpeg" alt="Sleeping Dogs" class="img-fluid"></td>
+                        <td><img src="battlecats.jpeg" alt="Battle Cats" class="img-fluid"></td>
+                        <td><img src="arenabreakout.jpeg" alt="Arena Breakout" class="img-fluid"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
         <p>These games are all really fun! You should try them!</p>
     </main>
-
+    <footer class="mt-auto text-center py-3" style="background-color:#a23600; color: rgb(255, 255, 255);">
+        <p class="fw-bold mb-1">This is the website made by Morris</p>
+        <ul class="list-unstyled mb-0">
+            <li>How's my website?</li>
+            <li>Have feedback? Email me at 318451@shakopeeschools.org</li>
+        </ul>
+    </footer>
 </body>
 
 </html>
